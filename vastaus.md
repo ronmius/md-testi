@@ -15,3 +15,7 @@
 ## osio 3
 
 1.gitin pull request on pyynto yhdistää eri haara main haaraan pyynto menee githubin sivuille jossa joku otaa sen vastaan tai pistää sen pois
+
+## osio 4
+
+1.github on paikka missä ihmiset voivat jakka koodeja muille taas git on sovellus jolla voi tehdä muutoksia eri fileihin tai githubiin
